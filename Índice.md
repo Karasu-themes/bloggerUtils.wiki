@@ -1,1 +1,0 @@
-Aquí encontrarás la lista de funciones disponibles actualmente
