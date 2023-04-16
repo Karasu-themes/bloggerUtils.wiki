@@ -27,4 +27,13 @@ console.log(template(strTemplate, objTemplate);
 //- <h2>El mejor título del mundo</h2> <p>Éste es un ejemplo de un resumen de una entrada.</p>
 ```
 
+## Directivas
+
+Las directivas son trozos de código que te permiten manipular cierta lógica de tu diseño para darle más dinamismo.
+
+### directiva por defecto
+
+La directiva por defecto es la más básica de todas y permite obtener el valor de una propiedad de un objeto usando los brackets `{keyName}`.
+
+
 > en proceso...
