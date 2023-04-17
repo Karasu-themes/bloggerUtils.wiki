@@ -8,7 +8,7 @@
 //- importamos la función
 import { typos } from './node_modules/bloggerUtils/src/index.js';
 
-Creamos la variable que almacena un string "true"
+// Creamos la variable que almacena un string "true"
 const boolStr = "true";
 
 // Mostramos el resultado
