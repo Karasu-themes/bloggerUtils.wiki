@@ -4,6 +4,10 @@
 
 ## Sintaxis
 
+```
+$key{value}
+```
+
 La sintaxis empleada en `parserConfig` se basa en el siguiente texto: `$key{value}` dónde `key` es cualquier combinación de caracteres que representan una propiedad de un objeto y `{value}` siendo `value` el valor asociado a dicha propiedad. La función parserConfig está pensada para generar código de configuración que necesitemos que el usuario final manipule en nuestro complemento, su sintaxis sencilla y fácil de manejar será de ayuda para aquellas personas que no tengan conocimiento del lenguaje (javascript).
 
 ## Modo de uso
