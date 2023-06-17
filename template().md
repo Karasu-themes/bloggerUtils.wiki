@@ -31,9 +31,27 @@ console.log(template(strTemplate, objTemplate);
 
 Las directivas son trozos de código que te permiten manipular cierta lógica de tu diseño para darle más dinamismo.
 
-### directiva por defecto
+### directiva de variables
 
-La directiva por defecto es la más básica de todas y permite obtener el valor de una propiedad de un objeto usando los brackets `{keyName}`.
+La directiva de variables es la más básica de todas y permite obtener el valor de una propiedad de un objeto usando los brackets `{keyName}`.
+
+### directiva if, else
+
+La directiva if y else son dos directivas que te permitirán mostrar una parte de tu template si existe o no la propiedad establecida. Su sintaxis es la siguiente:
+
+```
+// directiva if
+{if.keyName
+// tu código aquí
+/}
+
+// directiva else
+{else.keyName
+// tu código aquí
+/}
+```
+
+donde `keyName` es la propiedad que estamos revisando que existe o no.
 
 ### directiva loop
 
