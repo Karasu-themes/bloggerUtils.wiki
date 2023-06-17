@@ -35,5 +35,21 @@ Las directivas son trozos de código que te permiten manipular cierta lógica de
 
 La directiva por defecto es la más básica de todas y permite obtener el valor de una propiedad de un objeto usando los brackets `{keyName}`.
 
+### directiva loop
+
+La directiva loop te permitirá recorrer un array de elementos y mostrarlos en tu template. Su sintaxis es ésta:
+
+```
+{loop.keyName
+@index
+@value
+/loop}
+```
+
+donde `keyName` es el nombre de la propiedad que almacena el array. `@index` es el índice del loop y `@value` es el valor para cada elemento del array.
+
+> Importante: la directiva loop no es compatible con objetos.
+
+### directiva image
 
 > en proceso...
